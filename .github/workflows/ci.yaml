@@ -14,6 +14,7 @@ jobs:
       matrix:
         project:
           - day1_exp
+          - day2_a_lex
     steps:
       - uses: actions/checkout@v6
       - name: Test ${{ matrix.project }}
